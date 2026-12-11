@@ -12,7 +12,7 @@ I'm 16, and I have a lot of aspirations I plan to finish in this one life. I fel
 
 One of the first projects I ever made was my own website for my thoughts, where I'd blog whatever came to mind. Now I make content about that on [akshat.thoughts](https://instagram.com/akshat.thoughts) on Instagram, alongside my personal account, [akshat.taristal](https://instagram.com/akshat.taristal). Most people overlook this, but I've started looking deeper into things. Maybe it's my character. Whatever it is, I'm glad to be working toward my future goals as I start my adventure in the tech space.
 
-**Currently:** running [Unseen Interactives](https://unseeninteractive.org/), the studio I started with my friends that runs everything we make. Right now that means [Apex Clubs](https://unseeninteractive.org/projects/apex-clubs), our Roblox soccer game.
+**Currently:** I'm an IB student who's constantly balancing my social life, my CS projects and the rigor of IB, all while keeping my grades up. On the building side, I'm running [Unseen Interactives](https://unseeninteractive.org/), the studio my friends and I started, where we're working on [Apex Clubs](https://unseeninteractive.org/projects/apex-clubs), our Roblox soccer game. Outside of that, I'm growing my content, getting my upcoming clothing brand ready (documentation coming this summer), and wrestling. And through all of it, I'm still a best friend, a son and a brother. It's a lot to juggle, but I wouldn't have it any other way.
 
 ## Apex Clubs
 
