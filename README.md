@@ -10,7 +10,7 @@ CEO & Founder, [Unseen Interactives](https://unseeninteractive.org/) · Creator,
 
 I'm 16, and I have a lot of aspirations I plan to finish in this one life. I fell in love with making cool stuff at a very young age. Whether it was online or in real life, I was always building something with a childlike smile. One thing I always wonder about is how people overlook the tools our modern time has given us. I think it's beautiful.
 
-One of the first projects I ever made was my own website for my thoughts, where I'd blog whatever came to mind. Now I make content about that on @b!, alongside my personal account, @tara. Most people overlook this, but I've started looking deeper into things. Maybe it's my character. Whatever it is, I'm glad to be working toward my future goals as I start my adventure in the tech space.
+One of the first projects I ever made was my own website for my thoughts, where I'd blog whatever came to mind. Now I make content about that on [akshat.thoughts](https://instagram.com/akshat.thoughts) on Instagram, alongside my personal account, [akshat.taristal](https://instagram.com/akshat.taristal). Most people overlook this, but I've started looking deeper into things. Maybe it's my character. Whatever it is, I'm glad to be working toward my future goals as I start my adventure in the tech space.
 
 **Currently:** running [Unseen Interactives](https://unseeninteractive.org/), the studio I started with my friends that runs everything we make. Right now that means [Apex Clubs](https://unseeninteractive.org/projects/apex-clubs), our Roblox soccer game.
 
