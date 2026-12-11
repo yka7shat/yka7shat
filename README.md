@@ -1,16 +1,26 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**yka7shat/yka7shat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://github.com/yka7shat.png" width="160" />
 
-Here are some ideas to get you started:
+### akshat.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+yka7shat · he/him
+
+</div>
+
+you met me at a very modern time.
+
+**Currently:** [Unseen Interactive](https://unseeninteractive.org/)
+
+## Find me
+
+- **YouTube:** [@storyofakshat](https://youtube.com/@storyofakshat)
+- **Instagram:** [akshat.taristal](https://instagram.com/akshat.taristal)
+- **X:** [@storyofakshat](https://x.com/storyofakshat)
+- **Email:** akshat.rai2408@gmail.com
+
+<div align="center">
+
+[unseeninteractive.org](https://unseeninteractive.org/) · [YouTube](https://youtube.com/@storyofakshat) · [Instagram](https://instagram.com/akshat.taristal) · [X](https://x.com/storyofakshat)
+
+</div>
