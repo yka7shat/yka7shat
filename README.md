@@ -8,9 +8,11 @@ CEO & Founder, [Unseen Interactives](https://unseeninteractive.org/) · Creator,
 
 </div>
 
-I'm 16, and I have a lot of aspirations I plan to finish in this one life. I fell in love with making cool stuff at a very young age. Whether it was online or in real life, I was always building something with a childlike smile. One thing I always wonder about is how people overlook the tools our modern time has given us. I think it's beautiful.
+I fell in love with making cool stuff at a very young age. Whether it was online or in real life, I was always building something with a childlike smile. One thing I always wonder about is how many people overlook the tools our modern time has given us. Anyone can build almost anything now, and I think that's beautiful.
 
-One of the first projects I ever made was my own website for my thoughts, where I'd blog whatever came to mind. Now I make content about that on [akshat.thoughts](https://instagram.com/akshat.thoughts) on Instagram, alongside my personal account, [akshat.taristal](https://instagram.com/akshat.taristal). Most people overlook this, but I've started looking deeper into things. Maybe it's my character. Whatever it is, I'm glad to be working toward my future goals as I start my adventure in the tech space.
+One of the first projects I ever made was my own website, where I'd blog whatever came to mind. That habit never left. Now I share my thoughts on [akshat.thoughts](https://instagram.com/akshat.thoughts) and my life on [akshat.taristal](https://instagram.com/akshat.taristal). Somewhere along the way I started looking deeper into things. Maybe it's just my character. Whatever it is, it's led me here: building things I'm proud of, in public, starting now.
+
+I have a lot of aspirations I plan to finish in this one life God gave me. I'm building toward a future to prove to myself that I can, to make my parents proud of what I've created, and to reach a $100M net worth one day.
 
 **Currently:** I'm an IB student who's constantly balancing my social life, my CS projects and the rigor of IB, all while keeping my grades up. On the building side, I'm running [Unseen Interactives](https://unseeninteractive.org/), the studio my friends and I started, where we're working on [Apex Clubs](https://unseeninteractive.org/projects/apex-clubs), our Roblox soccer game. Outside of that, I'm growing my content, getting my upcoming clothing brand ready (documentation coming this summer), and wrestling. And through all of it, I'm still a best friend, a son and a brother. It's a lot to juggle, but I wouldn't have it any other way.
 
