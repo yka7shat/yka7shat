@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./photo.jpg" width="220" />
+<img src="./photo.jpg" width="170" />
 
 ### Akshat Rai
 
