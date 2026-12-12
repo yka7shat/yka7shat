@@ -4,7 +4,7 @@
 
 ### Akshat Rai
 
-CEO & Founder, [Unseen Interactives](https://unseeninteractive.org/) · Creator, 50k+ views · 16
+<sub><i>CEO & Founder, <a href="https://unseeninteractive.org/">Unseen Interactives</a> · Creator, 50k+ views · 16</i></sub>
 
 </div>
 
