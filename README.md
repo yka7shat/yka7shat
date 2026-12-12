@@ -4,7 +4,7 @@
 
 ### Akshat Rai
 
-<sub>CEO & Founder, <a href="https://unseeninteractive.org/">Unseen Interactives</a> · Creator, 50k+ views · 16</sub>
+<sub>CEO & Founder, <a href="https://unseeninteractive.org/">Unseen Interactive</a> · Creator, 50k+ views · 16</sub>
 
 </div>
 
@@ -14,7 +14,7 @@ One of the first projects I ever made was my own website, where I'd blog whateve
 
 I have a lot of aspirations I plan to finish in this one life God gave me. I'm building toward a future to prove to myself that I can, to make my parents proud of what I've created, and to reach a $100M net worth one day.
 
-**Currently:** I'm an IB student who's constantly balancing my social life, my CS projects, extracurriculars on the side and the rigor of IB, all while keeping my grades up. On the building side, I'm running [Unseen Interactives](https://unseeninteractive.org/), the studio my friends and I started, where we're working on [Apex Clubs](https://unseeninteractive.org/projects/apex-clubs), our Roblox soccer game. Outside of that, I'm growing my content, getting my upcoming clothing brand ready (documentation coming this summer), and wrestling. And through all of it, I'm still a best friend, a son and a brother. It's a lot to juggle, but I wouldn't have it any other way.
+**Currently:** I'm an IB student who's constantly balancing my social life, my CS projects, extracurriculars on the side and the rigor of IB, all while keeping my grades up. On the building side, I'm running [Unseen Interactive](https://unseeninteractive.org/), the studio my friends and I started, where we're working on [Apex Clubs](https://unseeninteractive.org/projects/apex-clubs), our Roblox soccer game. Outside of that, I'm growing my content, getting my upcoming clothing brand ready (documentation coming this summer), and wrestling. And through all of it, I'm still a best friend, a son and a brother. It's a lot to juggle, but I wouldn't have it any other way.
 
 ## Apex Clubs
 
@@ -22,7 +22,7 @@ I have a lot of aspirations I plan to finish in this one life God gave me. I'm b
 
 <div align="center">
 
-<sub><a href="https://unseeninteractive.org/">Unseen Interactives</a> · <a href="https://unseeninteractive.org/projects/apex-clubs">Apex Clubs</a></sub>
+<sub><a href="https://unseeninteractive.org/">Unseen Interactive</a> · <a href="https://unseeninteractive.org/projects/apex-clubs">Apex Clubs</a></sub>
 
 <sub><b>personal brand</b> — <a href="https://youtube.com/@storyofakshat">YouTube</a> · <a href="https://instagram.com/akshat.taristal">Instagram</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<b>my thoughts</b> — <a href="https://www.youtube.com/@thoughtsofakshat">YouTube</a> · <a href="https://www.instagram.com/akshats.thoughts/">Instagram</a></sub>
 
