@@ -24,9 +24,9 @@ I have a lot of aspirations I plan to finish in this one life God gave me. I'm b
 
 <sub><a href="https://unseeninteractive.org/">Unseen Interactives</a> · <a href="https://unseeninteractive.org/projects/apex-clubs">Apex Clubs</a></sub>
 
-<sub><b>my life</b> — <a href="https://youtube.com/@storyofakshat">YouTube @storyofakshat</a> · <a href="https://instagram.com/akshat.taristal">Instagram @akshat.taristal</a></sub>
+<sub><b>personal brand</b> — <a href="https://youtube.com/@storyofakshat">YouTube</a> · <a href="https://instagram.com/akshat.taristal">Instagram</a></sub>
 
-<sub><b>my thoughts</b> — <a href="https://www.youtube.com/@thoughtsofakshat">YouTube @thoughtsofakshat</a> · <a href="https://www.instagram.com/akshats.thoughts/">Instagram @akshats.thoughts</a></sub>
+<sub><b>my thoughts</b> — <a href="https://www.youtube.com/@thoughtsofakshat">YouTube</a> · <a href="https://www.instagram.com/akshats.thoughts/">Instagram</a></sub>
 
 <sub><a href="https://x.com/storyofakshat">X</a> · <a href="mailto:akshat.rai2408@gmail.com">Email</a></sub>
 
