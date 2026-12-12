@@ -10,7 +10,7 @@
 
 I fell in love with making cool stuff at a very young age. Whether it was online or in real life, I was always building something with a childlike smile. One thing I always wonder about is how many people overlook the tools our modern time has given us. Anyone can build almost anything now, and I think that's beautiful.
 
-One of the first projects I ever made was my own website, where I'd blog whatever came to mind. That habit never left. Now I share my thoughts on [akshat.thoughts](https://instagram.com/akshat.thoughts) and my life on [akshat.taristal](https://instagram.com/akshat.taristal). Somewhere along the way I started looking deeper into things. Maybe it's just my character. Whatever it is, it's led me here: building things I'm proud of, in public, starting now.
+One of the first projects I ever made was my own website, where I'd blog whatever came to mind. That habit never left. Now I share my thoughts on [akshats.thoughts](https://www.instagram.com/akshats.thoughts/) and my life on [akshat.taristal](https://instagram.com/akshat.taristal). Somewhere along the way I started looking deeper into things. Maybe it's just my character. Whatever it is, it's led me here: building things I'm proud of, in public, starting now.
 
 I have a lot of aspirations I plan to finish in this one life God gave me. I'm building toward a future to prove to myself that I can, to make my parents proud of what I've created, and to reach a $100M net worth one day.
 
@@ -22,6 +22,12 @@ I have a lot of aspirations I plan to finish in this one life God gave me. I'm b
 
 <div align="center">
 
-[unseeninteractive.org](https://unseeninteractive.org/) · [YouTube](https://youtube.com/@storyofakshat) · [Instagram](https://instagram.com/akshat.taristal) · [X](https://x.com/storyofakshat) · [Email](mailto:akshat.rai2408@gmail.com)
+<sub><a href="https://unseeninteractive.org/">Unseen Interactives</a> · <a href="https://unseeninteractive.org/projects/apex-clubs">Apex Clubs</a></sub>
+
+<sub><b>my life</b> — <a href="https://youtube.com/@storyofakshat">YouTube @storyofakshat</a> · <a href="https://instagram.com/akshat.taristal">Instagram @akshat.taristal</a></sub>
+
+<sub><b>my thoughts</b> — <a href="https://www.youtube.com/@thoughtsofakshat">YouTube @thoughtsofakshat</a> · <a href="https://www.instagram.com/akshats.thoughts/">Instagram @akshats.thoughts</a></sub>
+
+<sub><a href="https://x.com/storyofakshat">X</a> · <a href="mailto:akshat.rai2408@gmail.com">Email</a></sub>
 
 </div>
